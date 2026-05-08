@@ -330,18 +330,29 @@ h1 {
 }
 
 .empty,
-.error {
+.error,
+.notice {
   padding: 22px;
   color: #607089;
 }
 
-.error {
+.error,
+.notice {
   max-width: 1280px;
   margin: 0 auto 12px;
-  border: 1px solid #fecaca;
   border-radius: 8px;
+}
+
+.error {
+  border: 1px solid #fecaca;
   background: #fff1f2;
   color: #be123c;
+}
+
+.notice {
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
 @media (max-width: 900px) {

@@ -1,7 +1,7 @@
 import { AlertTriangle, BriefcaseBusiness, CheckCircle2, Filter, RefreshCw, Search } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
-import { analyzeJob, fetchJobs, updateJobStatus } from "./api";
+import { DEMO_FALLBACK_MESSAGE, analyzeJob, fetchJobs, isDemoMode, updateJobStatus } from "./api";
 import type { ApplicationStatus, Job, MatchAnalysis } from "./types";
 
 const statusLabels: Record<ApplicationStatus, string> = {
@@ -25,6 +25,7 @@ function App() {
   const [minScore, setMinScore] = useState("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [demoNotice, setDemoNotice] = useState("");
 
   const selectedId = selectedJob?.id;
 
@@ -42,6 +43,7 @@ function App() {
     setError("");
     try {
       const data = await fetchJobs({ keyword, location, status, minScore });
+      setDemoNotice(isDemoMode() ? DEMO_FALLBACK_MESSAGE : "");
       setJobs(data);
       setSelectedJob((current) => {
         if (current && data.some((job) => job.id === current.id)) {
@@ -50,6 +52,7 @@ function App() {
         return data[0] ?? null;
       });
     } catch (err) {
+      setDemoNotice(DEMO_FALLBACK_MESSAGE);
       setError(err instanceof Error ? err.message : "加载失败");
     } finally {
       setLoading(false);
@@ -128,6 +131,7 @@ function App() {
         </button>
       </section>
 
+      {demoNotice && <div className="notice">{demoNotice}</div>}
       {error && <div className="error">{error}</div>}
 
       <section className="workspace">
