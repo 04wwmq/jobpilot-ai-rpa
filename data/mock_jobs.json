@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Python 后端开发工程师（校招）",
+    "company": "云舟科技",
+    "location": "上海",
+    "salary": "12-18K",
+    "requirements": ["Python", "FastAPI", "SQL", "RESTful API", "应届生"],
+    "description": "参与企业自动化平台后端开发，有导师带教，欢迎计算机相关专业应届生投递。",
+    "link": "https://mock.jobs/job/python-backend-campus"
+  },
+  {
+    "title": "React 全栈开发实习转正",
+    "company": "星桥数据",
+    "location": "杭州",
+    "salary": "10-15K",
+    "requirements": ["React", "TypeScript", "Python", "SQLite", "实习转正"],
+    "description": "负责内部数据看板和接口联调，团队提供代码评审和新人培养机制。",
+    "link": "https://mock.jobs/job/react-fullstack-intern"
+  },
+  {
+    "title": "RPA 自动化开发助理",
+    "company": "流程引擎实验室",
+    "location": "远程",
+    "salary": "8-12K",
+    "requirements": ["Python", "Playwright", "爬虫基础", "0-1年"],
+    "description": "使用 Playwright 和脚本工具完成网页自动化采集、数据清洗和流程编排。",
+    "link": "https://mock.jobs/job/rpa-assistant"
+  },
+  {
+    "title": "Java 后端开发工程师",
+    "company": "海川金融外包",
+    "location": "深圳",
+    "salary": "14-22K",
+    "requirements": ["Java", "Spring Boot", "MySQL", "3年以上"],
+    "description": "金融系统驻场外包项目，要求抗压能力强，可能存在阶段性加班。",
+    "link": "https://mock.jobs/job/java-finance-outsourcing"
+  },
+  {
+    "title": "前端工程师（业务增长）",
+    "company": "鲸跃互娱",
+    "location": "北京",
+    "salary": "13-20K",
+    "requirements": ["React", "TypeScript", "数据埋点", "A/B Test"],
+    "description": "负责增长活动页、运营工具和数据实验平台，节奏较快，强调业务理解。",
+    "link": "https://mock.jobs/job/frontend-growth"
+  },
+  {
+    "title": "初级 AI 应用开发工程师",
+    "company": "智简未来",
+    "location": "上海",
+    "salary": "15-25K",
+    "requirements": ["Python", "FastAPI", "LLM API", "Prompt Engineering", "应届"],
+    "description": "参与 AI Agent 应用、知识库问答和自动化工作流开发，重视工程落地能力。",
+    "link": "https://mock.jobs/job/junior-ai-app"
+  }
+]
+
